@@ -1,0 +1,19 @@
+name: Rename in translations
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  rename:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Replace name
+        run: |
+          grep -rl "MJLauncher" app_mojo/src/main/res --include=strings.xml | xargs -r sed -i 's/MJLauncher/CloudyLauncher/g'
+      - name: Commit
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add -A
+          git commit -m "Rename MJLauncher to CloudyLauncher in translations" || echo "nothing to commit"
+          git push
