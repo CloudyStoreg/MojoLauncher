@@ -63,5 +63,11 @@
 
 
     </PreferenceCategory>
+    <PreferenceCategory android:title="@string/about_title">
+        <Preference
+            android:key="aboutLauncher"
+            android:title="CloudyLauncher"
+            android:summary="@string/about_text" />
+    </PreferenceCategory>
 
 </PreferenceScreen>
