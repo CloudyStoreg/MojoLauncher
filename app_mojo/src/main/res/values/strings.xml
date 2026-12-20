@@ -3,7 +3,7 @@
     <!-- App name part -->
     <string name="app_short_name">CloudyLauncher</string>
     <string name="about_title">About the launcher</string>
-    <string name="about_text">CloudyLauncher is based on MojoLauncher, which is based on PojavLauncher. Thanks to the authors of both projects. License: GNU LGPLv3. Source code: https://github.com/ivanandrusenko887-commits/MojoLauncher</string>
+    <string name="about_text">CloudyLauncher is based on MojoLauncher, which is based on PojavLauncher. Thanks to the authors of both projects. License: GNU LGPLv3. Source code: https://github.com/CloudyStoreg/MojoLauncher</string>
 
     <!-- Action bar part -->
 
